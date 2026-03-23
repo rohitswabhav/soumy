@@ -1,0 +1,202 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "E:\\Projects\\HandsOnEvaluationTaskAPI\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{1CB5E7A7-9428-4C4F-8420-0AEBDA1C7272}|HandsOnEvaluationTaskAPI\\HandsOnEvaluationTaskAPI.csproj|e:\\projects\\handsonevaluationtaskapi\\handsonevaluationtaskapi\\readme.txt||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{1CB5E7A7-9428-4C4F-8420-0AEBDA1C7272}|HandsOnEvaluationTaskAPI\\HandsOnEvaluationTaskAPI.csproj|solutionrelative:handsonevaluationtaskapi\\readme.txt||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1CB5E7A7-9428-4C4F-8420-0AEBDA1C7272}|HandsOnEvaluationTaskAPI\\HandsOnEvaluationTaskAPI.csproj|e:\\projects\\handsonevaluationtaskapi\\handsonevaluationtaskapi\\controllers\\dashboardprogresscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1CB5E7A7-9428-4C4F-8420-0AEBDA1C7272}|HandsOnEvaluationTaskAPI\\HandsOnEvaluationTaskAPI.csproj|solutionrelative:handsonevaluationtaskapi\\controllers\\dashboardprogresscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1CB5E7A7-9428-4C4F-8420-0AEBDA1C7272}|HandsOnEvaluationTaskAPI\\HandsOnEvaluationTaskAPI.csproj|e:\\projects\\handsonevaluationtaskapi\\handsonevaluationtaskapi\\services\\dashboardprogressservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1CB5E7A7-9428-4C4F-8420-0AEBDA1C7272}|HandsOnEvaluationTaskAPI\\HandsOnEvaluationTaskAPI.csproj|solutionrelative:handsonevaluationtaskapi\\services\\dashboardprogressservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1CB5E7A7-9428-4C4F-8420-0AEBDA1C7272}|HandsOnEvaluationTaskAPI\\HandsOnEvaluationTaskAPI.csproj|e:\\projects\\handsonevaluationtaskapi\\handsonevaluationtaskapi\\services\\iservices\\idashboardprogressservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1CB5E7A7-9428-4C4F-8420-0AEBDA1C7272}|HandsOnEvaluationTaskAPI\\HandsOnEvaluationTaskAPI.csproj|solutionrelative:handsonevaluationtaskapi\\services\\iservices\\idashboardprogressservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1CB5E7A7-9428-4C4F-8420-0AEBDA1C7272}|HandsOnEvaluationTaskAPI\\HandsOnEvaluationTaskAPI.csproj|e:\\projects\\handsonevaluationtaskapi\\handsonevaluationtaskapi\\repositories\\dashboardprogressrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1CB5E7A7-9428-4C4F-8420-0AEBDA1C7272}|HandsOnEvaluationTaskAPI\\HandsOnEvaluationTaskAPI.csproj|solutionrelative:handsonevaluationtaskapi\\repositories\\dashboardprogressrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1CB5E7A7-9428-4C4F-8420-0AEBDA1C7272}|HandsOnEvaluationTaskAPI\\HandsOnEvaluationTaskAPI.csproj|e:\\projects\\handsonevaluationtaskapi\\handsonevaluationtaskapi\\repositories\\irepositories\\idashboardprogressrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1CB5E7A7-9428-4C4F-8420-0AEBDA1C7272}|HandsOnEvaluationTaskAPI\\HandsOnEvaluationTaskAPI.csproj|solutionrelative:handsonevaluationtaskapi\\repositories\\irepositories\\idashboardprogressrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1CB5E7A7-9428-4C4F-8420-0AEBDA1C7272}|HandsOnEvaluationTaskAPI\\HandsOnEvaluationTaskAPI.csproj|e:\\projects\\handsonevaluationtaskapi\\handsonevaluationtaskapi\\dtos\\progressresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1CB5E7A7-9428-4C4F-8420-0AEBDA1C7272}|HandsOnEvaluationTaskAPI\\HandsOnEvaluationTaskAPI.csproj|solutionrelative:handsonevaluationtaskapi\\dtos\\progressresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1CB5E7A7-9428-4C4F-8420-0AEBDA1C7272}|HandsOnEvaluationTaskAPI\\HandsOnEvaluationTaskAPI.csproj|e:\\projects\\handsonevaluationtaskapi\\handsonevaluationtaskapi\\models\\projecthealth.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1CB5E7A7-9428-4C4F-8420-0AEBDA1C7272}|HandsOnEvaluationTaskAPI\\HandsOnEvaluationTaskAPI.csproj|solutionrelative:handsonevaluationtaskapi\\models\\projecthealth.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1CB5E7A7-9428-4C4F-8420-0AEBDA1C7272}|HandsOnEvaluationTaskAPI\\HandsOnEvaluationTaskAPI.csproj|e:\\projects\\handsonevaluationtaskapi\\handsonevaluationtaskapi\\models\\sitemaster.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1CB5E7A7-9428-4C4F-8420-0AEBDA1C7272}|HandsOnEvaluationTaskAPI\\HandsOnEvaluationTaskAPI.csproj|solutionrelative:handsonevaluationtaskapi\\models\\sitemaster.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1CB5E7A7-9428-4C4F-8420-0AEBDA1C7272}|HandsOnEvaluationTaskAPI\\HandsOnEvaluationTaskAPI.csproj|e:\\projects\\handsonevaluationtaskapi\\handsonevaluationtaskapi\\models\\enums\\projectenums.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1CB5E7A7-9428-4C4F-8420-0AEBDA1C7272}|HandsOnEvaluationTaskAPI\\HandsOnEvaluationTaskAPI.csproj|solutionrelative:handsonevaluationtaskapi\\models\\enums\\projectenums.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Readme.txt",
+              "DocumentMoniker": "E:\\Projects\\HandsOnEvaluationTaskAPI\\HandsOnEvaluationTaskAPI\\Readme.txt",
+              "RelativeDocumentMoniker": "HandsOnEvaluationTaskAPI\\Readme.txt",
+              "ToolTip": "E:\\Projects\\HandsOnEvaluationTaskAPI\\HandsOnEvaluationTaskAPI\\Readme.txt",
+              "RelativeToolTip": "HandsOnEvaluationTaskAPI\\Readme.txt",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003109|",
+              "WhenOpened": "2026-03-20T12:24:36.875Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "DashboardProgressController.cs",
+              "DocumentMoniker": "E:\\Projects\\HandsOnEvaluationTaskAPI\\HandsOnEvaluationTaskAPI\\Controllers\\DashboardProgressController.cs",
+              "RelativeDocumentMoniker": "HandsOnEvaluationTaskAPI\\Controllers\\DashboardProgressController.cs",
+              "ToolTip": "E:\\Projects\\HandsOnEvaluationTaskAPI\\HandsOnEvaluationTaskAPI\\Controllers\\DashboardProgressController.cs",
+              "RelativeToolTip": "HandsOnEvaluationTaskAPI\\Controllers\\DashboardProgressController.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAwwBwAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-20T12:21:26.032Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "DashboardProgressService.cs",
+              "DocumentMoniker": "E:\\Projects\\HandsOnEvaluationTaskAPI\\HandsOnEvaluationTaskAPI\\Services\\DashboardProgressService.cs",
+              "RelativeDocumentMoniker": "HandsOnEvaluationTaskAPI\\Services\\DashboardProgressService.cs",
+              "ToolTip": "E:\\Projects\\HandsOnEvaluationTaskAPI\\HandsOnEvaluationTaskAPI\\Services\\DashboardProgressService.cs",
+              "RelativeToolTip": "HandsOnEvaluationTaskAPI\\Services\\DashboardProgressService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAABEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-20T12:21:07.436Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "IDashboardProgressService.cs",
+              "DocumentMoniker": "E:\\Projects\\HandsOnEvaluationTaskAPI\\HandsOnEvaluationTaskAPI\\Services\\IServices\\IDashboardProgressService.cs",
+              "RelativeDocumentMoniker": "HandsOnEvaluationTaskAPI\\Services\\IServices\\IDashboardProgressService.cs",
+              "ToolTip": "E:\\Projects\\HandsOnEvaluationTaskAPI\\HandsOnEvaluationTaskAPI\\Services\\IServices\\IDashboardProgressService.cs",
+              "RelativeToolTip": "HandsOnEvaluationTaskAPI\\Services\\IServices\\IDashboardProgressService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAABFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-20T12:20:58.69Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "IDashboardProgressRepository.cs",
+              "DocumentMoniker": "E:\\Projects\\HandsOnEvaluationTaskAPI\\HandsOnEvaluationTaskAPI\\Repositories\\IRepositories\\IDashboardProgressRepository.cs",
+              "RelativeDocumentMoniker": "HandsOnEvaluationTaskAPI\\Repositories\\IRepositories\\IDashboardProgressRepository.cs",
+              "ToolTip": "E:\\Projects\\HandsOnEvaluationTaskAPI\\HandsOnEvaluationTaskAPI\\Repositories\\IRepositories\\IDashboardProgressRepository.cs",
+              "RelativeToolTip": "HandsOnEvaluationTaskAPI\\Repositories\\IRepositories\\IDashboardProgressRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAABDAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-20T12:14:27.925Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "SiteMaster.cs",
+              "DocumentMoniker": "E:\\Projects\\HandsOnEvaluationTaskAPI\\HandsOnEvaluationTaskAPI\\Models\\SiteMaster.cs",
+              "RelativeDocumentMoniker": "HandsOnEvaluationTaskAPI\\Models\\SiteMaster.cs",
+              "ToolTip": "E:\\Projects\\HandsOnEvaluationTaskAPI\\HandsOnEvaluationTaskAPI\\Models\\SiteMaster.cs",
+              "RelativeToolTip": "HandsOnEvaluationTaskAPI\\Models\\SiteMaster.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-20T11:53:04.277Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c64b9c2-e352-428e-a56d-0ace190b99a6}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "ProgressResponseDTO.cs",
+              "DocumentMoniker": "E:\\Projects\\HandsOnEvaluationTaskAPI\\HandsOnEvaluationTaskAPI\\DTOs\\ProgressResponseDTO.cs",
+              "RelativeDocumentMoniker": "HandsOnEvaluationTaskAPI\\DTOs\\ProgressResponseDTO.cs",
+              "ToolTip": "E:\\Projects\\HandsOnEvaluationTaskAPI\\HandsOnEvaluationTaskAPI\\DTOs\\ProgressResponseDTO.cs",
+              "RelativeToolTip": "HandsOnEvaluationTaskAPI\\DTOs\\ProgressResponseDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-20T11:38:19.632Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "ProjectHealth.cs",
+              "DocumentMoniker": "E:\\Projects\\HandsOnEvaluationTaskAPI\\HandsOnEvaluationTaskAPI\\Models\\ProjectHealth.cs",
+              "RelativeDocumentMoniker": "HandsOnEvaluationTaskAPI\\Models\\ProjectHealth.cs",
+              "ToolTip": "E:\\Projects\\HandsOnEvaluationTaskAPI\\HandsOnEvaluationTaskAPI\\Models\\ProjectHealth.cs",
+              "RelativeToolTip": "HandsOnEvaluationTaskAPI\\Models\\ProjectHealth.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAABGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-20T11:36:35.384Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "DashboardProgressRepository.cs",
+              "DocumentMoniker": "E:\\Projects\\HandsOnEvaluationTaskAPI\\HandsOnEvaluationTaskAPI\\Repositories\\DashboardProgressRepository.cs",
+              "RelativeDocumentMoniker": "HandsOnEvaluationTaskAPI\\Repositories\\DashboardProgressRepository.cs",
+              "ToolTip": "E:\\Projects\\HandsOnEvaluationTaskAPI\\HandsOnEvaluationTaskAPI\\Repositories\\DashboardProgressRepository.cs",
+              "RelativeToolTip": "HandsOnEvaluationTaskAPI\\Repositories\\DashboardProgressRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAABLAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-20T11:08:13.05Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "ProjectEnums.cs",
+              "DocumentMoniker": "E:\\Projects\\HandsOnEvaluationTaskAPI\\HandsOnEvaluationTaskAPI\\Models\\Enums\\ProjectEnums.cs",
+              "RelativeDocumentMoniker": "HandsOnEvaluationTaskAPI\\Models\\Enums\\ProjectEnums.cs",
+              "ToolTip": "E:\\Projects\\HandsOnEvaluationTaskAPI\\HandsOnEvaluationTaskAPI\\Models\\Enums\\ProjectEnums.cs",
+              "RelativeToolTip": "HandsOnEvaluationTaskAPI\\Models\\Enums\\ProjectEnums.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-20T11:45:03.321Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
